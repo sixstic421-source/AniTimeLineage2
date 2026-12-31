@@ -48,7 +48,7 @@ An Xposed / LSPosed module that ports the classic **AniTime** animated character
 
 ---
 
-# AniTimeLineage (Русская версия)
+# AniTimeLineage 
 
 Xposed / LSPosed модуль, который переносит классические анимированные спрайтовые часы **AniTime** на экран блокировки AOSP / LineageOS, в стандартное меню **Обои и стиль** и в режим **Always-on Display (AoD)**.
 
